@@ -120,6 +120,7 @@ Less typing, less status-meeting drudgery.
 | Tool | What it does |
 |---|---|
 | [**Granola**](https://granola.so/) | AI notes that augment *your* notes — best for solo thinkers |
+| [**ReMynd**](https://remyndai.com/) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. |
 | [**Otter.ai**](https://otter.ai/) | Live transcription & searchable archive |
 | [**Fireflies**](https://fireflies.ai/) | Bot joins calls, layers analytics — built for sales teams |
 | [**Fathom**](https://fathom.video/) | Unlimited free recording & summaries |
